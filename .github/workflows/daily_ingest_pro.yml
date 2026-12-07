@@ -4,7 +4,7 @@ on:
   schedule:
     # 19:43 UTC = 20:43 invierno (CET) / 21:43 verano (CEST)
     # Evita el minuto :00 y da más de 3h de margen antes de medianoche
-    - cron: '43 19 * * *'
+    #- cron: '43 19 * * *'
   workflow_dispatch:
     inputs:
       days_offset:
